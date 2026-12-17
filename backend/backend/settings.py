@@ -1,5 +1,6 @@
 
 import os
+import logging
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -143,6 +144,26 @@ CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
     "https://YOUR-VERCEL-DOMAIN.vercel.app",
 ]
+
+
+# Logging
+
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "handlers": {
+        "console": {
+            "class": "logging.StreamHandler",
+        },
+    },
+    "loggers": {
+        "django.request": {
+            "handlers": ["console"],
+            "level": "ERROR",
+            "propagate": False,
+        },
+    },
+}
 
 
 # Default Primary Key
