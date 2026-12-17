@@ -12,8 +12,7 @@ SECRET_KEY = os.environ.get(
     "django-insecure-local-development-key-change-later"
 )
 
-# DEBUG = os.environ.get("DJANGO_DEBUG", "True") == "True"
-DEBUG=True
+DEBUG = os.environ.get("DJANGO_DEBUG", "False").lower() == "true"
 
 ALLOWED_HOSTS = [
     "localhost",
