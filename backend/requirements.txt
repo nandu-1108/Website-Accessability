@@ -1,0 +1,7 @@
+Django
+djangorestframework
+django-cors-headers
+playwright
+axe-playwright-python
+gunicorn
+whitenoise
