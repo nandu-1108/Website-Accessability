@@ -1,3 +1,4 @@
+
 # AccessAble – Website Accessibility Analyzer
 
 AccessAble is a web-based application that helps identify accessibility issues on websites. Users can enter a website URL and scan it to find accessibility violations, view an accessibility score, and generate a PDF report.
@@ -12,7 +13,7 @@ AccessAble is a web-based application that helps identify accessibility issues o
 - View previous scan history.
 - Generate downloadable PDF reports.
 
-- ## Live Demo
+## Live Demo
 
 Try AccessAble here:
 
@@ -62,11 +63,21 @@ https://website-accessability-xi.vercel.app/
 
 ## Installation and Setup
 
+### Prerequisites
+
+- Python
+- Node.js and npm
+- Git
+
 ### 1. Clone the Repository
 
     git clone https://github.com/nandu-1108/Website-Accessability.git
 
+    cd Website-Accessability
+
 ### 2. Backend Setup
+
+Open a terminal:
 
     cd backend
 
@@ -74,9 +85,7 @@ Create a virtual environment:
 
     python -m venv venv
 
-Activate the virtual environment:
-
-Windows:
+Activate the virtual environment (Windows):
 
     venv\Scripts\activate
 
@@ -102,7 +111,7 @@ Backend runs at:
 
 ### 3. Frontend Setup
 
-Open another terminal:
+Open another terminal from the project root:
 
     cd frontend
 
@@ -132,6 +141,17 @@ The main purpose of AccessAble is to make website accessibility testing easier b
 
 It helps developers understand accessibility problems and improve the usability of their websites.
 
+## Deployment Status
+
+- Frontend: Deployed on Vercel.
+- Backend: Source code available on GitHub and can be run locally.
+
+**Live Frontend:**
+
+https://website-accessability-xi.vercel.app/
+
+The complete website scanning functionality requires the Django backend to be running and the frontend to be configured to communicate with it.
+
 ## Future Improvements
 
 - Add more accessibility testing features.
@@ -143,5 +163,3 @@ It helps developers understand accessibility problems and improve the usability 
 ## Note
 
 AccessAble currently uses axe-core for automated accessibility testing. It identifies common accessibility violations, but automated testing alone cannot guarantee complete WCAG compliance.
-
----
